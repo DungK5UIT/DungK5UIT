@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=220&section=header&text=Nguyen%20Huu%20Dung&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI-Assisted%20Engineering&descAlignY=55&descSize=18" width="100%"/>
 
+<img src="assets/avatar.png" width="150" height="150" style="border-radius:50%;object-fit:cover;" alt="Nguyen Huu Dung"/>
+
 <a href="https://www.linkedin.com/in/d%C5%A9ng-nguy%E1%BB%85n-h%E1%BB%AFu-62833a316/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=1E293B&center=true&vCenter=true&width=650&lines=Backend+Engineer+%40+Java+Spring+Boot+%2B+Python+FastAPI;System+Performance+%26+Query+Optimization;Redis+Streams+%2B+Event-Driven+Architecture;AI-Assisted+Engineering+with+Cursor+%2F+Claude+%2F+Copilot;Undergraduate+Researcher+%40+UIT+-+Time+Series+Forecasting" alt="Typing SVG" />
 </a>
