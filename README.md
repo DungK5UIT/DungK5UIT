@@ -1,66 +1,63 @@
-# Hi, I'm Nguyen Huu Dung 👋
+## Hi, I'm Dung 👋
 
-**Backend Software Engineer — Systems Performance & AI-Assisted Engineering**
+**Software Engineer** · Java · Python · LLM Applications — Ho Chi Minh City, Vietnam
 
-Backend developer who actually ships things. Event-driven pipelines, optimized APIs, and production systems used by real users.
+I build backend systems that keep working when things go wrong: no lost messages, no duplicate work, and a safe fallback when an AI model gets it wrong.
+Final-year Information Systems student at UIT (VNU-HCM) — **available full-time now** for SWE internships and new-grad roles.
 
-📍 Ho Chi Minh City, Vietnam · 📧 nguyenhuudung1072005@gmail.com · 📞 (+84) 896 003 107 · 🔗 [LinkedIn](https://www.linkedin.com/in/d%C5%A9ng-nguy%E1%BB%85n-h%E1%BB%AFu-62833a316/)
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
+[![Email](https://img.shields.io/badge/Email-nguyenhuudung1072005%40gmail.com-1d4ed8?style=flat&logo=gmail&logoColor=white)](mailto:nguyenhuudung1072005@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Huu%20Dung-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/d%C5%A9ng-nguy%E1%BB%85n-h%E1%BB%AFu-62833a316/)
 
 ---
 
-### 🎯 About me
+### 🔧 What I'm working on
 
-- 🎓 Information Systems student at University of Information Technology (UIT), VNU-HCM — graduating March 2027, GPA 3.0/4.0
-- ⚡ Cut end-to-end processing latency from **15s → 7s (53%)** while holding **99.9% uptime** on a Spring Boot service on GCP
-- 🛡️ Redesigned messaging pipeline with Redis Streams + Postgres Outbox pattern, cutting execution errors by **90%** for **200+ enterprise groups**
-- 📉 Optimized data payloads and queries, cutting redundant network overhead by **40%**
-- 🚀 Shipped microservices serving **50+ active commercial users** on [ytb5a.asia](https://ytb5a.asia)
-- 🔍 Kept concurrent API scanning under **200ms** response time while building automated test suites
-- 🤖 Uses AI-assisted engineering (Cursor, Claude, GitHub Copilot) daily to speed up delivery, test generation, and debugging
-- 📄 Co-author of a research paper on Conv1D-LSTM time-series forecasting for agricultural market prices, advised by Dr. Cao Thi Nhan (UIT)
-- 🗣️ IELTS 6.0 · Comfortable working in English
+**AI Order-Intake System** — *freelance, in daily production since Mar 2026* · `private client project`
 
-### 💼 Highlighted work
+Turns customer chats in Zalo groups into print orders for a printing company: reads sizes, materials and quantities, quotes from the price list, prepares CMYK print files, and hands unclear cases to the right staff member.
 
-🔹 **Enterprise Real-Time Messaging Automation System** — *Mar 2026 – Present, Freelance*
-Real-time event processing for 200+ enterprise groups; Redis Streams + Postgres Outbox pattern cut execution errors by 90%.
+- **Reliable ingestion** — Node.js bridge → Redis Streams (consumer groups, ack, reclaim) → Python gateway → SQLite inbox, de-duplicated by source event ID
+- **Safe LLM use** — orders as a state machine with staff approval; Gemini Vision / Qwen / DeepSeek outputs validated against JSON schemas and business rules, with fallback to rules or staff
+- **Shared LLM client** — Redis-based rate limiter that reserves capacity for customer traffic, retries with backoff, key rotation, per-call cost logging
+- **Quality** — 680+ automated tests in GitHub Actions, a chat simulator for end-to-end testing, shadow mode, Telegram alerts
 
-🔹 **[YouTube Data Automation & SaaS Platform](https://ytb5a.asia)** — *Oct 2025 – Feb 2026, TechByte Technology Investment*
-Java Spring Boot microservices on GCP for 50+ commercial users; diagnosed DB bottlenecks and cut latency 15s → 7s (53%) at 99.9% uptime.
+> Code is private for the client; happy to walk through the architecture in an interview.
 
-🔹 **Agricultural Market Price Forecasting** — *May 2026 – Present, Undergraduate Researcher, UIT*
-Multivariate Conv1D-LSTM model for time-series forecasting; built Pandas/NumPy preprocessing pipelines and PyTorch validation workflows.
+---
 
-🔹 **FSAFE — Domain Security & Threat Intelligence** — *Jun 2025 – Oct 2025, TechByte Technology Investment*
-Concurrent API scanning kept under 200ms response time; authored automated unit test suites for bug verification.
+### 📌 Featured project
 
-### 📈 Impact at a glance
+**[Pepper Price Forecasting Platform](https://github.com/DungK5UIT/Pepper-Price-Forecasting-PlatForm)** · [Live demo](https://pepper-price-forecasting-plat-form.vercel.app)
 
-| Metric | Result |
-|---|---|
-| ⚡ Latency reduced | 15s → 7s (53%) |
-| 🛡️ Execution errors cut | 90% |
-| 📉 Network overhead cut | 40% |
-| 🏢 Enterprise groups served | 200+ |
-| 👥 Active commercial users | 50+ |
-| ⏱️ Uptime | 99.9% |
-| 🎯 API response time | < 200ms |
+Three services — Spring Boot 4 (Java 21), FastAPI, Next.js — on Render, Supabase PostgreSQL and Vercel, forecasting Vietnamese black pepper prices with a 10–90% uncertainty band.
 
-### 📫 Contact
+- Every run back-tests gradient boosting against a naive baseline on 261 months of data — the baseline was more accurate, so the baseline ships
+- Daily collection via GitHub Actions that fails loudly: two sources cross-checked, idempotent writes, `STALE` health status
+- 8 Architecture Decision Records, requirements traced to test cases
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/d%C5%A9ng-nguy%E1%BB%85n-h%E1%BB%AFu-62833a316/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nguyenhuudung1072005@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DungK5UIT)
+---
+
+### 🧰 Tech stack
+
+- **Backend:** Java · Spring Boot · Spring Security · Python · FastAPI · REST APIs
+- **Data:** PostgreSQL · Redis (Streams) · SQLite · Flyway
+- **Infra:** Docker · GitHub Actions · Linux · GCP · Render · Vercel
+- **AI:** LLM integration & evaluation · scikit-learn · pandas · TensorFlow/Keras · Claude Code · Cursor
+- **Frontend:** TypeScript · Next.js · React · Tailwind CSS
+
+---
+
+### 📄 Research
+
+First author — *"Enhance Agricultural Price Forecasting Across Diverse Markets: A Multivariate Causal Conv1D-LSTM Approach"*, under review at *Operations Research and Decisions*.
+
+---
+
+### 💼 Experience
+
+| Role | Where | When |
+|---|---|---|
+| Software Engineer (Freelance) | AI order-intake system for a printing company | Mar 2026 – Present |
+| Software Engineer | TechByte Technology Investment — [ytb5a.asia](https://ytb5a.asia), Spring Boot on GCP, 50+ paying users | Oct 2025 – Feb 2026 |
+
+📫 Open to Software Engineer internships and new-grad roles — Ho Chi Minh City, Singapore or remote.
