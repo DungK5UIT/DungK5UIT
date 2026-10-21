@@ -1,63 +1,70 @@
-## Hi, I'm Dung 👋
+# Hi, I'm Nguyen Huu Dung 👋
 
-**Software Engineer** · Java · Python · LLM Applications — Ho Chi Minh City, Vietnam
+**Software Engineer — Backend Systems & LLM Applications**
 
-I build backend systems that keep working when things go wrong: no lost messages, no duplicate work, and a safe fallback when an AI model gets it wrong.
-Final-year Information Systems student at UIT (VNU-HCM) — **available full-time now** for SWE internships and new-grad roles.
+I build backend systems that keep working when things go wrong: no lost messages, no duplicate work, and a safe fallback when an AI model gets it wrong. Event-driven pipelines, production LLM features and services used by real customers.
 
-[![Email](https://img.shields.io/badge/Email-nguyenhuudung1072005%40gmail.com-1d4ed8?style=flat&logo=gmail&logoColor=white)](mailto:nguyenhuudung1072005@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Huu%20Dung-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/d%C5%A9ng-nguy%E1%BB%85n-h%E1%BB%AFu-62833a316/)
+📍 Ho Chi Minh City, Vietnam · 📧 nguyenhuudung1072005@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/dung-huu-nguyen-uit/) · ✅ **Available full-time now**
 
----
-
-### 🔧 What I'm working on
-
-**AI Order-Intake System** — *freelance, in daily production since Mar 2026* · `private client project`
-
-Turns customer chats in Zalo groups into print orders for a printing company: reads sizes, materials and quantities, quotes from the price list, prepares CMYK print files, and hands unclear cases to the right staff member.
-
-- **Reliable ingestion** — Node.js bridge → Redis Streams (consumer groups, ack, reclaim) → Python gateway → SQLite inbox, de-duplicated by source event ID
-- **Safe LLM use** — orders as a state machine with staff approval; Gemini Vision / Qwen / DeepSeek outputs validated against JSON schemas and business rules, with fallback to rules or staff
-- **Shared LLM client** — Redis-based rate limiter that reserves capacity for customer traffic, retries with backoff, key rotation, per-call cost logging
-- **Quality** — 680+ automated tests in GitHub Actions, a chat simulator for end-to-end testing, shadow mode, Telegram alerts
-
-> Code is private for the client; happy to walk through the architecture in an interview.
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+</p>
 
 ---
 
-### 📌 Featured project
+### 🎯 About me
 
-**[Pepper Price Forecasting Platform](https://github.com/DungK5UIT/Pepper-Price-Forecasting-PlatForm)** · [Live demo](https://pepper-price-forecasting-plat-form.vercel.app)
+- 🎓 Final-year Information Systems student at University of Information Technology (UIT), VNU-HCM — graduating March 2027
+- 🤖 Sole engineer of an **AI order-intake system in daily production** since March 2026, serving **200+ customer groups**
+- 🛡️ Designed a **Redis Streams** ingestion pipeline with acknowledgement, reclaim and de-duplication — no lost or duplicated messages across crashes
+- ⚡ Cut end-to-end response time from **15s → 7s** on a Spring Boot service on GCP by fixing slow queries
+- 🚀 Built backend services for **50+ paying users** on [ytb5a.asia](https://ytb5a.asia)
+- 🧪 **680+ automated tests** in CI on my production system; requirements traced to tests on my forecasting platform
+- 🧠 Use AI-assisted engineering (Claude Code, Cursor) daily for delivery, test writing and debugging
+- 📄 **First author** of a Conv1D-LSTM forecasting paper under review, advised by Dr. Cao Thi Nhan (UIT)
 
-Three services — Spring Boot 4 (Java 21), FastAPI, Next.js — on Render, Supabase PostgreSQL and Vercel, forecasting Vietnamese black pepper prices with a 10–90% uncertainty band.
+### 💼 Highlighted work
 
-- Every run back-tests gradient boosting against a naive baseline on 261 months of data — the baseline was more accurate, so the baseline ships
-- Daily collection via GitHub Actions that fails loudly: two sources cross-checked, idempotent writes, `STALE` health status
-- 8 Architecture Decision Records, requirements traced to test cases
+🔹 **AI Order-Intake System for a Printing Company** — *Mar 2026 – Present, Freelance (sole developer)* · `private client code`
+Turns customer chats in Zalo groups into print orders. Node.js bridge → Redis Streams → Python workers → SQLite; orders run as a state machine with staff approval; Gemini Vision / Qwen / DeepSeek outputs are validated against JSON schemas and business rules, with fallback to rules or staff. Shared LLM client with a Redis rate limiter that reserves capacity for customer traffic.
 
----
+🔹 **[Pepper Price Forecasting Platform](https://github.com/DungK5UIT/Pepper-Price-Forecasting-PlatForm)** — *Aug 2026 – Sep 2026, Personal project* · [Live demo](https://pepper-price-forecasting-plat-form.vercel.app)
+Spring Boot 4 (Java 21) + FastAPI + Next.js on Render, Supabase and Vercel. Every run back-tests gradient boosting against a naive baseline on 261 months of data — the baseline was more accurate, so the baseline ships. Fail-loud daily ingestion via GitHub Actions, 8 ADRs.
 
-### 🧰 Tech stack
+🔹 **[YouTube Data Automation & SaaS Platform](https://ytb5a.asia)** — *Oct 2025 – Feb 2026, TechByte Technology Investment*
+Java Spring Boot services on GCP for 50+ paying users: third-party API integrations, scheduled jobs and data pipelines; cut latency 15s → 7s.
 
-- **Backend:** Java · Spring Boot · Spring Security · Python · FastAPI · REST APIs
-- **Data:** PostgreSQL · Redis (Streams) · SQLite · Flyway
-- **Infra:** Docker · GitHub Actions · Linux · GCP · Render · Vercel
-- **AI:** LLM integration & evaluation · scikit-learn · pandas · TensorFlow/Keras · Claude Code · Cursor
-- **Frontend:** TypeScript · Next.js · React · Tailwind CSS
+🔹 **FSAFE — Domain Security & Threat Intelligence** — *Jun 2025 – Oct 2025, TechByte Technology Investment*
+Concurrent API scanning for domain security checks; wrote automated unit test suites for bug verification.
 
----
+🔹 **Agricultural Market Price Forecasting** — *May 2026 – Present, Undergraduate Researcher, UIT*
+Multivariate Conv1D-LSTM model for time-series forecasting across markets; built pandas/NumPy preprocessing and validation pipelines.
 
-### 📄 Research
+### 📈 At a glance
 
-First author — *"Enhance Agricultural Price Forecasting Across Diverse Markets: A Multivariate Causal Conv1D-LSTM Approach"*, under review at *Operations Research and Decisions*.
+| Metric | Result |
+|---|---|
+| 🏭 Production system running daily | since Mar 2026 |
+| 🏢 Customer groups served | 200+ |
+| ⚡ Latency reduced | 15s → 7s |
+| 👥 Paying users | 50+ |
+| 🧪 Automated tests | 680+ |
+| 📊 Back-test history | 261 months |
+| 📝 Architecture Decision Records | 8 |
 
----
+### 📫 Contact
 
-### 💼 Experience
-
-| Role | Where | When |
-|---|---|---|
-| Software Engineer (Freelance) | AI order-intake system for a printing company | Mar 2026 – Present |
-| Software Engineer | TechByte Technology Investment — [ytb5a.asia](https://ytb5a.asia), Spring Boot on GCP, 50+ paying users | Oct 2025 – Feb 2026 |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dung-huu-nguyen-uit/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nguyenhuudung1072005@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DungK5UIT)
 
 📫 Open to Software Engineer internships and new-grad roles — Ho Chi Minh City, Singapore or remote.
